@@ -1,0 +1,16 @@
+base:
+  random_seed: 42
+  target_col: "Revenue"
+
+preprocess:
+  test_size: 0.2
+  raw_data_path: "data/raw/online_shoppers_intention.csv"
+  train_output_path: "data/processed/train.csv"
+  test_output_path: "data/processed/test.csv"
+
+train:
+  model_type: "random_forest"
+  n_estimators: 150
+  max_depth: 10
+  min_samples_split: 5
+  f1_promotion_threshold: 0.60

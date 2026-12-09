@@ -1,0 +1,26 @@
+stages:
+  preprocess:
+    cmd: poetry run python -m propensity.pipeline preprocess
+    deps:
+      - data/raw/online_shoppers_intention.csv
+      - src/propensity/data/preprocess.py
+    params:
+      - base.random_seed
+      - base.target_col
+      - preprocess.test_size
+    outs:
+      - data/processed/train.csv
+      - data/processed/test.csv
+
+  train:
+    cmd: poetry run python -m propensity.pipeline train
+    deps:
+      - data/processed/train.csv
+      - data/processed/test.csv
+      - src/propensity/models/train.py
+    params:
+      - base.random_seed
+      - train.n_estimators
+      - train.max_depth
+      - train.min_samples_split
+      - train.f1_promotion_threshold

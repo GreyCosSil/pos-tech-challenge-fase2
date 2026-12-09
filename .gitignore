@@ -1,0 +1,11 @@
+.env
+.venv/
+
+__pycache__/
+
+mlruns/
+mlartifacts/
+models/
+*.pkl
+data/raw/*.csv
+data/processed/*.csv
