@@ -6,11 +6,19 @@ import mlflow.sklearn
 import pandas as pd
 from mlflow.tracking import MlflowClient
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score, roc_auc_score
+from sklearn.metrics import (
+    accuracy_score,
+    f1_score,
+    precision_score,
+    recall_score,
+    roc_auc_score,
+)
 
 
 class ModelTrainer:
-    """Treina o classificador, registra métricas no MLflow e gerencia o Model Registry."""
+    """Treina o classificador, registra métricas no MLflow e gerencia o Model
+    Registry.
+    """
 
     def __init__(self, params: dict[str, Any], model_name: str, seed: int) -> None:
         self.params = params
@@ -46,7 +54,9 @@ class ModelTrainer:
 
     def run(self, train_path: Path, test_path: Path, target_col: str) -> None:
         """Executa o treino completo com tracking e registro condicional no MLflow."""
-        x_train, y_train = self._split_features_target(pd.read_csv(train_path), target_col)
+        x_train, y_train = self._split_features_target(
+            pd.read_csv(train_path), target_col
+        )
         x_test, y_test = self._split_features_target(pd.read_csv(test_path), target_col)
 
         with mlflow.start_run() as run:
