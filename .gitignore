@@ -5,7 +5,7 @@ __pycache__/
 
 mlruns/
 mlartifacts/
-models/
+/models/
 *.pkl
 data/raw/*.csv
 data/processed/*.csv
