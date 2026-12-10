@@ -1,6 +1,6 @@
 stages:
   preprocess:
-    cmd: poetry run python -m propensity.pipeline preprocess
+    cmd: uv run python -m propensity.pipeline preprocess
     deps:
       - data/raw/online_shoppers_intention.csv
       - src/propensity/data/preprocess.py
@@ -13,7 +13,7 @@ stages:
       - data/processed/test.csv
 
   train:
-    cmd: poetry run python -m propensity.pipeline train
+    cmd: uv run python -m propensity.pipeline train
     deps:
       - data/processed/train.csv
       - data/processed/test.csv
