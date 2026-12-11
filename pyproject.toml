@@ -2,7 +2,7 @@
 name = "ecommerce-purchase-propensity"
 version = "0.1.0"
 description = "Pipeline MLOps de propensão de compra em e-commerce (Tech Challenge Fase 2)"
-authors = [{ name = "Grupo Tech Challenge", email = "grupo@fiap.com.br" }]
+authors = [{ name = "Grupo Tech Challenge", email = "greyce.cos.sil@gmail.com" }]
 readme = "README.md"
 requires-python = ">=3.11,<4.0"
 dependencies = [
