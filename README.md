@@ -26,3 +26,32 @@ Uma empresa de e-commerce precisa identificar, em tempo hábil, quais sessões d
         │
         ▼  (Condicional: F1 >= threshold)
 [MLflow Model Registry]             ──► Alias: @champion
+```
+
+## 🚀 Como Configurar (Setup)
+
+## Pré-requisitos
+
+- Python 3.11 ou 3.12 para executar a aplicação e os testes localmente.
+- Docker composer.
+
+## 1. Obter o projeto
+
+```bash
+git clone https://github.com/GreyCosSil/pos-tech-challenge-fase2.git
+cd pos-tech-challenge-fase2
+```
+
+## 2. Configurar as variáveis de ambiente
+
+Crie o arquivo local `.env` a partir do exemplo:
+
+```bash
+cp .env.example .env
+```
+
+No PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
