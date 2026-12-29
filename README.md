@@ -1,6 +1,6 @@
 # pos-tech-challenge-fase2
 
-Pipeline MLOps reproduzível para predição de propensão de compra em e-commerce com **Scikit-Learn**, **DVC**, **MLflow** (Tracking e Model Registry), **Poetry** e **Docker**.
+Pipeline MLOps reproduzível para predição de propensão de compra em e-commerce com **Scikit-Learn**, **DVC**, **MLflow** (Tracking e Model Registry), **uv** e **Docker**.
 
 ---
 
